@@ -19,7 +19,7 @@ FHIR API Support
 
  
 
-GE Customer Support can assist via this forum with the following general information and questions:
+**GE Customer Support can assist via this forum with the following general information and questions:**
 
 Where to access GE FHIR documentation
 Content available on the GE FHIR API site
@@ -28,7 +28,7 @@ Information about the Centricity Partner Program
 Information about GE Healthcare Digital paid Services Offerings related to the GE FHIR API’s 
  
 
-Peer to Peer support on this forum is intended to provide help for the below, for which GE does not offer support:
+**Peer to Peer support on this forum is intended to provide help for the below, for which GE does not offer support:**
 
 Code level questions- technical, syntax, API resource technical details
 Code reviews
@@ -36,7 +36,7 @@ Postman or other development environment related issues
 Azure application, configuration or technical questions
  
 
-Additional resources for Developers include:
+**Additional resources for Developers include:**
 
 HL7 FHIR Info: https://www.hl7.org/fhir/overview-dev.html
 Centricity FHIR API SITE: https://mydata.gehealthcare.com/home
