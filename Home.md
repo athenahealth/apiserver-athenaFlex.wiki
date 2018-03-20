@@ -1,5 +1,5 @@
-![](C:\Users\212608251\Desktop\FHIR_logo.png)
-### Welcome to the Centricity FHIR API Developer (apiserver.gehealthcare.com) Support Wiki 
+![HL7 FHIR](C:\FHIR_logo.png)
+### Welcome to the Centricity FHIR API Developer Support Wiki 
 
  
 
