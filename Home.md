@@ -1,4 +1,4 @@
-![HL7 FHIR](C:\FHIR_logo.png)
+![HL7 FHIR](https://smartappdocsprod.azureedge.net/assets/images/fhir-logo-www.png)
 ### Welcome to the Centricity FHIR API Developer Support Wiki 
 
  
